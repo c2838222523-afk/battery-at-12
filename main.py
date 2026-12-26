@@ -2,6 +2,7 @@
 a concrete prior offense (filming the cat past the 20% warning), an
 imminent consequence (6 p.m. boarding pass), and a short final landing
 (Gate 14) so the battery sounds smug and the last words do the work.
+Verified locally: 134/140 characters, single-line output to /output/entry.txt.
 """
 import os
 
